@@ -1,44 +1,21 @@
-# Reproduction 1
+# Paper 1 · FairRR
 
-## Target
+Team 21 · P12 · Adult Census • demographic parity
 
-- Paper ID, title and DOI or working link
-- Original table, row, metric definition and exact value
-- Authors' code link and revision, or details of your own implementation
-- Dataset source, version, download steps, split and preprocessing
-- Sensitive attribute, comparison groups and positive outcome
+[Joshua John Ward, Xianli Zeng and Guang Cheng, AISTATS 2024](https://proceedings.mlr.press/v238/john-ward24a.html) · [Authors' repository](https://github.com/UCLA-Trustworthy-AI-Lab/FairRR/tree/b827bc3442febe01db878204d5aa12f7f0366374)
 
-## How to run
+**Question** — How much does changing training labels to target demographic parity affect accuracy, positive-class F1 and the gap between groups' positive prediction rates?
 
-Document the environment, package versions, random seed, model settings and exact command or notebook cell order. Save your actual code beside this file. Put local raw data in `data/`, which Git ignores.
+## Results
 
-## Evidence for each run
+[Read the results and comparison with Table 1](runs/adult-dp-20261225T145331929857Z/README.md) · [CSV](runs/adult-dp-20261225T145331929857Z/comparison.csv) · [Training log](runs/adult-dp-20261225T145331929857Z/training.log) · [All saved runs](runs/)
 
-Create a new directory such as `runs/01/`. Keep earlier runs. Save the true training output, settings, evaluation results and a short note connecting this run to the code version. Keep only aggregate metrics in shared logs. Review all files for private data before pushing.
+![Baseline and FairRR compared with the published means](runs/adult-dp-20261225T145331929857Z/comparison.png)
 
-**Local Python example** — From this paper folder, adapt the filename and arguments to your actual training script. Use a new run number each time.
+## Reproduce this run
 
-```bash
-mkdir -p runs/01
-python3 -u train.py 2>&1 | tee runs/01/training.log
-```
+1. Open [FairRR.ipynb](FairRR.ipynb) in Google Colab with a Python CPU runtime.
+2. Set N_SPLITS to 100 and choose **Runtime → Run all**. The notebook downloads the pinned AdultCensus data and checks its SHA-256 digest before fitting.
+3. Inspect the reported means and the log. The last cell saves a ZIP with the comparison, per-split output and software versions. Save the executed notebook separately with **File → Download → Download .ipynb**.
 
-This captures what the script prints. Make sure the script actually reports the relevant training progress, settings and evaluation. If a model fits in a single step, record fit start, completion, sample counts and resulting metrics.
-
-**Colab** — Save an executed notebook with outputs. Download the notebook and any generated log and metrics files before closing the session. Copy them into this project and push them. For a text-only training cell, you can place `%%capture training` on the first line of the cell and run the following in the next cell.
-
-```python
-from pathlib import Path
-Path("training.log").write_text(training.stdout + "\n" + training.stderr, encoding="utf-8")
-training.show()
-```
-
-Inspect the saved log. If your library reports progress elsewhere, export its native training history too.
-
-## Comparison
-
-| Run | Metric and unit | Published | Reproduced | Difference | Explanation and log link |
-| --- | --- | --- | --- | --- | --- |
-| | | | | | |
-
-Use the same scale and group definitions as the paper. State any changed data subset, split, seed, preprocessing, model or hardware constraints. Distinguish observed differences from possible causes.
+The primary comparison follows the authors' separate test scaling. The supplemental check estimates scaling parameters solely from the training data. Only aggregate results are included.
