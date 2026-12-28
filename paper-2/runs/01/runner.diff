@@ -1,0 +1,11 @@
+--- current/reproduce.py
++++ partial/reproduce.py
+@@ -16 +16,2 @@
+-def fold(i, root, out):
++def fold(i):
++    root, out = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
+@@ -86,2 +87,2 @@
+-    with ProcessPoolExecutor(max_workers=5) as pool:
+-        for i in pool.map(fold,range(1,6),[root]*5,[out]*5):
++    with ProcessPoolExecutor(max_workers=3) as pool:
++        for i in pool.map(fold,range(1,6)):

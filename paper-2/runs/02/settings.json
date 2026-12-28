@@ -1,0 +1,16 @@
+{
+  "upstream": "d070e24d7295d31444f64d84f932c5ece5e3456a",
+  "data_sha256": "d180e410066da845eceb452417fbf8b119633f05526bcb29ef2c5b546d8946c5",
+  "script_sha256": "1b297edf5a4d18fc7374f70ef4f8f34cdf8d8c26bd3eaefb1413a262193224f4",
+  "python": "3.13.7",
+  "system": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "seed": 1,
+  "folds": 5,
+  "shuffle": true,
+  "matching": "NN",
+  "threshold": 0.05,
+  "step": 10,
+  "classifier": "XGBClassifier defaults; n_jobs=1",
+  "OMP_NUM_THREADS": 1
+}
