@@ -1,0 +1,17 @@
+{
+  "scaling": "primary",
+  "upstream": "d070e24d7295d31444f64d84f932c5ece5e3456a",
+  "data_sha256": "d180e410066da845eceb452417fbf8b119633f05526bcb29ef2c5b546d8946c5",
+  "script_sha256": "443b2086e6461a8b64dcb722374c2f55555760dd707436c3896b969c0084f2f4",
+  "python": "3.13.18",
+  "system": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu": "x86_64",
+  "seed": 1,
+  "folds": 5,
+  "shuffle": true,
+  "matching": "NN",
+  "threshold": 0.05,
+  "step": 10,
+  "classifier": "XGBClassifier defaults; n_jobs=1",
+  "OMP_NUM_THREADS": 1
+}
