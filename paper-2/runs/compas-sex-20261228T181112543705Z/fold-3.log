@@ -1,0 +1,211 @@
+Fold 3 train=5771 test=1443 features=18
+0.003s fit 1 start n=5771
+0.222s fit 1 complete trees=100
+1. Split the compas dataset into majority group and minority group according to the number of sensitive attribute, besides split by label 0 and label 1
+X_train_majority_label0 shape: (2454, 18)
+X_train_majority_label1 shape: (2218, 18)
+X_train_minority_label0 shape: (711, 18)
+X_train_minority_label1 shape: (388, 18)
+2. Initialize FairnessExplainer
+--------Next, we will modify the minority group--------
+3(a). Match X_train_minority_label0 with X_train_majority_label0
+3(b). Match X_train_minority_label1 with X_train_majority_label1
+4(a). Use FairSHAP to find suitable values from X_train_majority_label0 to replace data in X_train_minority_label0
+4(b). Use FairSHAP to find suitable values from X_train_majority_label1 to replace data in X_train_minority_label1
+5. Calculate varphi and q
+There are 84 SHAP values greater than 0.05 in X_train_minority
+--------Next, we will modify the majority group--------
+3(a). Match X_train_majority_label0 with X_train_minority_label0
+3(b). Match X_train_majority_label1 with X_train_minority_label1
+4(a). Use FairSHAP to find suitable values from X_train_minority_label0 to replace data in X_train_majority_label0
+4(b). Use FairSHAP to find suitable values from X_train_minority_label1 to replace data in X_train_majority_label1
+执行时间: 73.4265 秒
+5. Calculate varphi and q
+There are 798 SHAP values greater than 0.05 in X_train_majority
+6. Calculate accuracy, DR, DP, EO, PP of the original model on X_test
+7. Start organizing modifications for the minority and majority groups and merge the new data; a total of 882 data points modified; train a new model using the new training set
+73.937s fit 2 start n=5771
+74.051s fit 2 complete trees=100
+74.213s fit 3 start n=5771
+74.343s fit 3 complete trees=100
+74.511s fit 4 start n=5771
+74.634s fit 4 complete trees=100
+74.792s fit 5 start n=5771
+74.906s fit 5 complete trees=100
+75.081s fit 6 start n=5771
+75.197s fit 6 complete trees=100
+75.381s fit 7 start n=5771
+75.513s fit 7 complete trees=100
+75.689s fit 8 start n=5771
+75.821s fit 8 complete trees=100
+76.016s fit 9 start n=5771
+76.147s fit 9 complete trees=100
+76.345s fit 10 start n=5771
+76.494s fit 10 complete trees=100
+76.732s fit 11 start n=5771
+76.879s fit 11 complete trees=100
+77.121s fit 12 start n=5771
+77.310s fit 12 complete trees=100
+77.566s fit 13 start n=5771
+77.738s fit 13 complete trees=100
+77.968s fit 14 start n=5771
+78.132s fit 14 complete trees=100
+78.373s fit 15 start n=5771
+78.566s fit 15 complete trees=100
+78.889s fit 16 start n=5771
+79.065s fit 16 complete trees=100
+79.288s fit 17 start n=5771
+79.437s fit 17 complete trees=100
+79.650s fit 18 start n=5771
+79.784s fit 18 complete trees=100
+79.987s fit 19 start n=5771
+80.143s fit 19 complete trees=100
+80.361s fit 20 start n=5771
+80.502s fit 20 complete trees=100
+80.695s fit 21 start n=5771
+80.812s fit 21 complete trees=100
+80.997s fit 22 start n=5771
+81.138s fit 22 complete trees=100
+81.338s fit 23 start n=5771
+81.487s fit 23 complete trees=100
+81.712s fit 24 start n=5771
+81.846s fit 24 complete trees=100
+82.077s fit 25 start n=5771
+82.240s fit 25 complete trees=100
+82.574s fit 26 start n=5771
+82.710s fit 26 complete trees=100
+82.927s fit 27 start n=5771
+83.084s fit 27 complete trees=100
+83.350s fit 28 start n=5771
+83.544s fit 28 complete trees=100
+83.822s fit 29 start n=5771
+83.955s fit 29 complete trees=100
+84.233s fit 30 start n=5771
+84.373s fit 30 complete trees=100
+84.669s fit 31 start n=5771
+84.810s fit 31 complete trees=100
+85.074s fit 32 start n=5771
+85.299s fit 32 complete trees=100
+85.605s fit 33 start n=5771
+85.737s fit 33 complete trees=100
+85.970s fit 34 start n=5771
+86.097s fit 34 complete trees=100
+86.337s fit 35 start n=5771
+86.459s fit 35 complete trees=100
+86.723s fit 36 start n=5771
+86.853s fit 36 complete trees=100
+87.136s fit 37 start n=5771
+87.419s fit 37 complete trees=100
+87.753s fit 38 start n=5771
+87.925s fit 38 complete trees=100
+88.274s fit 39 start n=5771
+88.460s fit 39 complete trees=100
+88.830s fit 40 start n=5771
+88.981s fit 40 complete trees=100
+89.285s fit 41 start n=5771
+89.468s fit 41 complete trees=100
+89.816s fit 42 start n=5771
+90.056s fit 42 complete trees=100
+90.576s fit 43 start n=5771
+90.907s fit 43 complete trees=100
+91.225s fit 44 start n=5771
+91.419s fit 44 complete trees=100
+91.751s fit 45 start n=5771
+91.891s fit 45 complete trees=100
+92.209s fit 46 start n=5771
+92.338s fit 46 complete trees=100
+92.628s fit 47 start n=5771
+92.770s fit 47 complete trees=100
+93.054s fit 48 start n=5771
+93.186s fit 48 complete trees=100
+93.449s fit 49 start n=5771
+93.580s fit 49 complete trees=100
+93.881s fit 50 start n=5771
+94.024s fit 50 complete trees=100
+94.364s fit 51 start n=5771
+94.510s fit 51 complete trees=100
+94.839s fit 52 start n=5771
+95.054s fit 52 complete trees=100
+95.371s fit 53 start n=5771
+95.499s fit 53 complete trees=100
+95.834s fit 54 start n=5771
+95.995s fit 54 complete trees=100
+96.314s fit 55 start n=5771
+96.457s fit 55 complete trees=100
+96.785s fit 56 start n=5771
+96.924s fit 56 complete trees=100
+97.292s fit 57 start n=5771
+97.430s fit 57 complete trees=100
+97.717s fit 58 start n=5771
+97.857s fit 58 complete trees=100
+98.147s fit 59 start n=5771
+98.267s fit 59 complete trees=100
+98.541s fit 60 start n=5771
+98.677s fit 60 complete trees=100
+99.029s fit 61 start n=5771
+99.207s fit 61 complete trees=100
+99.603s fit 62 start n=5771
+99.770s fit 62 complete trees=100
+100.124s fit 63 start n=5771
+100.278s fit 63 complete trees=100
+100.671s fit 64 start n=5771
+100.877s fit 64 complete trees=100
+101.388s fit 65 start n=5771
+101.562s fit 65 complete trees=100
+102.026s fit 66 start n=5771
+102.224s fit 66 complete trees=100
+102.598s fit 67 start n=5771
+102.748s fit 67 complete trees=100
+103.150s fit 68 start n=5771
+103.295s fit 68 complete trees=100
+103.686s fit 69 start n=5771
+103.818s fit 69 complete trees=100
+104.148s fit 70 start n=5771
+104.271s fit 70 complete trees=100
+104.617s fit 71 start n=5771
+104.737s fit 71 complete trees=100
+105.041s fit 72 start n=5771
+105.159s fit 72 complete trees=100
+105.490s fit 73 start n=5771
+105.619s fit 73 complete trees=100
+105.972s fit 74 start n=5771
+106.115s fit 74 complete trees=100
+106.446s fit 75 start n=5771
+106.599s fit 75 complete trees=100
+106.926s fit 76 start n=5771
+107.058s fit 76 complete trees=100
+107.433s fit 77 start n=5771
+107.596s fit 77 complete trees=100
+107.977s fit 78 start n=5771
+108.116s fit 78 complete trees=100
+108.501s fit 79 start n=5771
+108.620s fit 79 complete trees=100
+108.954s fit 80 start n=5771
+109.074s fit 80 complete trees=100
+109.420s fit 81 start n=5771
+109.541s fit 81 complete trees=100
+109.910s fit 82 start n=5771
+110.035s fit 82 complete trees=100
+110.471s fit 83 start n=5771
+110.633s fit 83 complete trees=100
+111.021s fit 84 start n=5771
+111.143s fit 84 complete trees=100
+111.534s fit 85 start n=5771
+111.686s fit 85 complete trees=100
+112.221s fit 86 start n=5771
+112.405s fit 86 complete trees=100
+112.957s fit 87 start n=5771
+113.121s fit 87 complete trees=100
+113.541s fit 88 start n=5771
+113.710s fit 88 complete trees=100
+114.171s fit 89 start n=5771
+114.342s fit 89 complete trees=100
+114.802s fit 90 start n=5771
+114.936s fit 90 complete trees=100
+8. Save results to CSV file
+CSV file saved: saved_results\compas\2-4_fairSHAP-KernelExplainer-0.05_NN_3-fold_results.csv
+All aggregate metrics independently verified for every fit
+action_number  new_accuracy   new_DR   new_DP   new_EO  new_PQP
+     original      0.676369 0.079045 0.156277 0.166865 0.050052
+          881      0.665974 0.073370 0.169464 0.178929 0.033927
+Elapsed 115.161s
