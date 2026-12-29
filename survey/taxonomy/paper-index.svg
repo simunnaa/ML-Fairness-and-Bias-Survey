@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="2403" viewBox="0 0 1800 2403" role="img" aria-labelledby="tx-title tx-desc">
+<title id="tx-title">Paper index by research focus</title><desc id="tx-desc">The survey groups thirty papers by their primary research focus. Each title links to its publication.</desc>
+<rect width="1800" height="2403" fill="white"/>
+<text x="68" y="58" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="2">TEAM 21    /    RESEARCH TAXONOMY</text>
+<text x="1730" y="58" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="21" font-weight="700" text-anchor="end" letter-spacing="1.8">30 PAPERS     /     2023–2026</text>
+<text x="65" y="125" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="55" font-weight="700" text-anchor="start" letter-spacing="-1">Papers by research focus</text>
+<text x="68" y="168" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">Select a paper ID or title to open its publication page.</text>
+<rect x="68" y="209" width="1664" height="49" rx="0" fill="#DFF3ED"/>
+<text x="88" y="243" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Bias assessment</text>
+<text x="1708" y="242" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="end" letter-spacing="0">13 papers</text>
+<text x="87" y="317.5" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Bias measurement</text>
+<path d="M349 309.5 V824.0" fill="none" stroke="#69AE9E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349 309.5 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="309.5" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<a xlink:href="https://aclanthology.org/2026.emnlp-main.9/" aria-label="P03 Benchmarking Bengali Dialectal Bias: A Multi-Stage Framework Integrating RAG-Based Translation and Human-Augmented RLAIF (2026)" target="_blank"><title>Benchmarking Bengali Dialectal Bias: A Multi-Stage Framework Integrating RAG-Based Translation and Human-Augmented RLAIF (2026)</title>
+<text x="386" y="317.5" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P03</text>
+<text x="460" y="302.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Benchmarking Bengali Dialectal Bias: A Multi-Stage Framework Integrating</text>
+<text x="460" y="333.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">RAG-Based Translation and Human-Augmented RLAIF</text>
+<text x="1718" y="316.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">EMNLP  2026</text>
+</a>
+<path d="M349 377.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="377.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 351 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2025.tacl-1.75/" aria-label="P10 BharatBBQ: A Multilingual Bias Benchmark for Question Answering in the Indian Context (2025)" target="_blank"><title>BharatBBQ: A Multilingual Bias Benchmark for Question Answering in the Indian Context (2025)</title>
+<text x="386" y="385.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P10</text>
+<text x="460" y="385.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">BharatBBQ: A Multilingual Bias Benchmark for Question Answering in the Indian Context</text>
+<text x="1718" y="384.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">TACL  2025</text>
+</a>
+<path d="M349 429.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="429.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 403 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2025.findings-emnlp.783/" aria-label="P11 Social Bias Evaluation for Large Language Models Requires Prompt Variations (2025)" target="_blank"><title>Social Bias Evaluation for Large Language Models Requires Prompt Variations (2025)</title>
+<text x="386" y="437.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P11</text>
+<text x="460" y="437.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Social Bias Evaluation for Large Language Models Requires Prompt Variations</text>
+<text x="1718" y="436.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">EMNLP Findings  2025</text>
+</a>
+<path d="M349 481.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="481.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 455 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/46bae562da84d63269673808e8eff777-Abstract-Datasets_and_Benchmarks_Track.html" aria-label="P13 ABCFair: an Adaptable Benchmark approach for Comparing Fairness Methods (2024)" target="_blank"><title>ABCFair: an Adaptable Benchmark approach for Comparing Fairness Methods (2024)</title>
+<text x="386" y="489.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P13</text>
+<text x="460" y="489.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">ABCFair: an Adaptable Benchmark approach for Comparing Fairness Methods</text>
+<text x="1718" y="488.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2024</text>
+</a>
+<path d="M349 533.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="533.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 507 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2026.acl-long.2204/" aria-label="P18 A Multilingual Social Bias Benchmark Incorporating Thinking Processes (2026)" target="_blank"><title>A Multilingual Social Bias Benchmark Incorporating Thinking Processes (2026)</title>
+<text x="386" y="541.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P18</text>
+<text x="460" y="541.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">A Multilingual Social Bias Benchmark Incorporating Thinking Processes</text>
+<text x="1718" y="540.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ACL  2026</text>
+</a>
+<path d="M349 600.5 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="600.5" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 559 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2026.eacl-long.264/" aria-label="P19 Beyond Names: How Grammatical Gender Markers Bias LLM-based Educational Recommendations (2026)" target="_blank"><title>Beyond Names: How Grammatical Gender Markers Bias LLM-based Educational Recommendations (2026)</title>
+<text x="386" y="608.5" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P19</text>
+<text x="460" y="593.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Beyond Names: How Grammatical Gender Markers Bias</text>
+<text x="460" y="624.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">LLM-based Educational Recommendations</text>
+<text x="1718" y="607.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">EACL  2026</text>
+</a>
+<path d="M349 668.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="668.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 642 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://papers.nips.cc/paper_files/paper/2025/hash/8cdc8e07038dcd423d382048b7063d07-Abstract-Conference.html" aria-label="P21 Size-adaptive Hypothesis Testing for Fairness (2025)" target="_blank"><title>Size-adaptive Hypothesis Testing for Fairness (2025)</title>
+<text x="386" y="676.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P21</text>
+<text x="460" y="676.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Size-adaptive Hypothesis Testing for Fairness</text>
+<text x="1718" y="675.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<path d="M349 720.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="720.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 694 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2025.findings-acl.179/" aria-label="P24 BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla (2025)" target="_blank"><title>BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla (2025)</title>
+<text x="386" y="728.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P24</text>
+<text x="460" y="728.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla</text>
+<text x="1718" y="727.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ACL Findings  2025</text>
+</a>
+<path d="M349 772.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="772.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 746 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2025.acl-long.966/" aria-label="P25 Multilingual Text-to-Image Generation Magnifies Gender Stereotypes (2025)" target="_blank"><title>Multilingual Text-to-Image Generation Magnifies Gender Stereotypes (2025)</title>
+<text x="386" y="780.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P25</text>
+<text x="460" y="780.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Multilingual Text-to-Image Generation Magnifies Gender Stereotypes</text>
+<text x="1718" y="779.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ACL  2025</text>
+</a>
+<path d="M349 824.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="824.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 798 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.mlr.press/v227/mehta24a.html" aria-label="P27 Evaluating the Fairness of Deep Learning Uncertainty Estimates in Medical Image Analysis (2024)" target="_blank"><title>Evaluating the Fairness of Deep Learning Uncertainty Estimates in Medical Image Analysis (2024)</title>
+<text x="386" y="832.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P27</text>
+<text x="460" y="832.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Evaluating the Fairness of Deep Learning Uncertainty Estimates in Medical Image Analysis</text>
+<text x="1718" y="831.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">MIDL  2024</text>
+</a>
+<text x="87" y="912.5" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Causal auditing</text>
+<path d="M349 904.5 V1055.0" fill="none" stroke="#69AE9E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349 904.5 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="904.5" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<a xlink:href="https://aclanthology.org/2026.emnlp-main.2/" aria-label="P05 PopResume: Causal Fairness Evaluation of LLM/VLM Resume Screeners with Population-Representative Dataset (2026)" target="_blank"><title>PopResume: Causal Fairness Evaluation of LLM/VLM Resume Screeners with Population-Representative Dataset (2026)</title>
+<text x="386" y="912.5" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P05</text>
+<text x="460" y="897.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">PopResume: Causal Fairness Evaluation of LLM/VLM Resume</text>
+<text x="460" y="928.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Screeners with Population-Representative Dataset</text>
+<text x="1718" y="911.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">EMNLP  2026</text>
+</a>
+<path d="M349 987.5 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="987.5" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 946 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/65b4660c1fee9842472e1557b582c940-Abstract-Datasets_and_Benchmarks_Track.html" aria-label="P14 Do Counterfactually Fair Image Classifiers Satisfy Group Fairness? – A Theoretical and Empirical Study (2024)" target="_blank"><title>Do Counterfactually Fair Image Classifiers Satisfy Group Fairness? – A Theoretical and Empirical Study (2024)</title>
+<text x="386" y="995.5" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P14</text>
+<text x="460" y="980.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Do Counterfactually Fair Image Classifiers Satisfy Group</text>
+<text x="460" y="1011.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Fairness? – A Theoretical and Empirical Study</text>
+<text x="1718" y="994.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2024</text>
+</a>
+<path d="M349 1055.0 H370" fill="none" stroke="#69AE9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1055.0" r="4.2" fill="#006C66" stroke="none" stroke-width="0"/>
+<path d="M383 1029 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/f7be3ebca4980b59fe3f665011115395-Abstract-Datasets_and_Benchmarks_Track.html" aria-label="P29 The Fragility of Fairness: Causal Sensitivity Analysis for Fair Machine Learning (2024)" target="_blank"><title>The Fragility of Fairness: Causal Sensitivity Analysis for Fair Machine Learning (2024)</title>
+<text x="386" y="1063.0" fill="#006C66" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P29</text>
+<text x="460" y="1063.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">The Fragility of Fairness: Causal Sensitivity Analysis for Fair Machine Learning</text>
+<text x="1718" y="1062.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2024</text>
+</a>
+<rect x="68" y="1112" width="1664" height="49" rx="0" fill="#E4EDFD"/>
+<text x="88" y="1146" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Data and training</text>
+<text x="1708" y="1145" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="end" letter-spacing="0">11 papers</text>
+<text x="87" y="1205.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Preprocessing</text>
+<path d="M349 1197.0 V1249.0" fill="none" stroke="#85A2E4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349 1197.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1197.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<a xlink:href="https://proceedings.mlr.press/v238/john-ward24a.html" aria-label="P12 FairRR: Pre-Processing for Group Fairness through Randomized Response (2024)" target="_blank"><title>FairRR: Pre-Processing for Group Fairness through Randomized Response (2024)</title>
+<text x="386" y="1205.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P12</text>
+<text x="460" y="1205.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">FairRR: Pre-Processing for Group Fairness through Randomized Response</text>
+<text x="1718" y="1204.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">AISTATS  2024</text>
+</a>
+<path d="M349 1249.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1249.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1223 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.mlr.press/v300/zhu26b.html" aria-label="P16 FairSHAP: Preprocessing for Fairness Through Attribution-Based Data Augmentation (2026)" target="_blank"><title>FairSHAP: Preprocessing for Fairness Through Attribution-Based Data Augmentation (2026)</title>
+<text x="386" y="1257.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P16</text>
+<text x="460" y="1257.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">FairSHAP: Preprocessing for Fairness Through Attribution-Based Data Augmentation</text>
+<text x="1718" y="1256.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">AISTATS  2026</text>
+</a>
+<text x="87" y="1337.5" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Representation</text>
+<text x="87" y="1369.5" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">learning</text>
+<path d="M349 1329.5 V1449.0" fill="none" stroke="#85A2E4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349 1329.5 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1329.5" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<a xlink:href="https://aclanthology.org/2026.eacl-long.199/" aria-label="P04 Measuring Mechanistic Independence: Can Bias Be Removed Without Erasing Demographics? (2026)" target="_blank"><title>Measuring Mechanistic Independence: Can Bias Be Removed Without Erasing Demographics? (2026)</title>
+<text x="386" y="1337.5" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P04</text>
+<text x="460" y="1322.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Measuring Mechanistic Independence: Can Bias Be</text>
+<text x="460" y="1353.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Removed Without Erasing Demographics?</text>
+<text x="1718" y="1336.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">EACL  2026</text>
+</a>
+<path d="M349 1397.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1397.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1371 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/23a8fdc2952481a626e2f9953c985d56-Abstract-Conference.html" aria-label="P09 Fairness-aware Anomaly Detection via Fair Projection (2025)" target="_blank"><title>Fairness-aware Anomaly Detection via Fair Projection (2025)</title>
+<text x="386" y="1405.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P09</text>
+<text x="460" y="1405.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Fairness-aware Anomaly Detection via Fair Projection</text>
+<text x="1718" y="1404.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<path d="M349 1449.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1449.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1423 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/090773124d680c312e0d2447d72f8981-Abstract-Conference.html" aria-label="P22 On Optimal Steering to Achieve Exact Fairness (2025)" target="_blank"><title>On Optimal Steering to Achieve Exact Fairness (2025)</title>
+<text x="386" y="1457.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P22</text>
+<text x="460" y="1457.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">On Optimal Steering to Achieve Exact Fairness</text>
+<text x="1718" y="1456.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<text x="87" y="1522.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">In-processing</text>
+<path d="M349 1514.0 V1805.0" fill="none" stroke="#85A2E4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349 1514.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1514.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<a xlink:href="https://proceedings.mlr.press/v267/alloula25a.html" aria-label="P06 Subgroups Matter for Robust Bias Mitigation (2025)" target="_blank"><title>Subgroups Matter for Robust Bias Mitigation (2025)</title>
+<text x="386" y="1522.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P06</text>
+<text x="460" y="1522.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Subgroups Matter for Robust Bias Mitigation</text>
+<text x="1718" y="1521.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ICML  2025</text>
+</a>
+<path d="M349 1581.5 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1581.5" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1540 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/17ca2b635fdb94dbd3292da790e3fd46-Abstract-Conference.html" aria-label="P07 FedFACT: A Provable Framework for Controllable Group-Fairness Calibration in Federated Learning (2025)" target="_blank"><title>FedFACT: A Provable Framework for Controllable Group-Fairness Calibration in Federated Learning (2025)</title>
+<text x="386" y="1589.5" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P07</text>
+<text x="460" y="1574.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">FedFACT: A Provable Framework for Controllable</text>
+<text x="460" y="1605.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Group-Fairness Calibration in Federated Learning</text>
+<text x="1718" y="1588.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<path d="M349 1649.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1649.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1623 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/1395b425d06a50e42fafe91cf04f3a98-Abstract-Conference.html" aria-label="P08 Some Optimizers are More Equal: Understanding the Role of Optimizers in Group Fairness (2025)" target="_blank"><title>Some Optimizers are More Equal: Understanding the Role of Optimizers in Group Fairness (2025)</title>
+<text x="386" y="1657.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P08</text>
+<text x="460" y="1657.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Some Optimizers are More Equal: Understanding the Role of Optimizers in Group Fairness</text>
+<text x="1718" y="1656.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<path d="M349 1701.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1701.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1675 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.mlr.press/v306/verine26a.html" aria-label="P17 Equalized Generative Treatment: Matching f-divergences for Fairness in Generative Models (2026)" target="_blank"><title>Equalized Generative Treatment: Matching f-divergences for Fairness in Generative Models (2026)</title>
+<text x="386" y="1709.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P17</text>
+<text x="460" y="1709.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Equalized Generative Treatment: Matching f-divergences for Fairness in Generative Models</text>
+<text x="1718" y="1708.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ICML  2026</text>
+</a>
+<path d="M349 1753.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1753.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1727 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://papers.nips.cc/paper_files/paper/2025/hash/b78adc1c1558bf344809275854d40fd6-Abstract-Conference.html" aria-label="P20 On Group Sufficiency Under Label Bias (2025)" target="_blank"><title>On Group Sufficiency Under Label Bias (2025)</title>
+<text x="386" y="1761.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P20</text>
+<text x="460" y="1761.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">On Group Sufficiency Under Label Bias</text>
+<text x="1718" y="1760.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<path d="M349 1805.0 H370" fill="none" stroke="#85A2E4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1805.0" r="4.2" fill="#234FAF" stroke="none" stroke-width="0"/>
+<path d="M383 1779 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.mlr.press/v224/feffer23a.html" aria-label="P30 Searching for Fairer Machine Learning Ensembles (2023)" target="_blank"><title>Searching for Fairer Machine Learning Ensembles (2023)</title>
+<text x="386" y="1813.0" fill="#234FAF" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P30</text>
+<text x="460" y="1813.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Searching for Fairer Machine Learning Ensembles</text>
+<text x="1718" y="1812.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">AutoML  2023</text>
+</a>
+<rect x="68" y="1862" width="1664" height="49" rx="0" fill="#FBEDDE"/>
+<text x="88" y="1896" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">Predictions and decisions</text>
+<text x="1708" y="1895" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="700" text-anchor="end" letter-spacing="0">6 papers</text>
+<text x="87" y="1970.5" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Post-processing</text>
+<path d="M349 1962.5 V2217.0" fill="none" stroke="#DA9D67" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M349 1962.5 H370" fill="none" stroke="#DA9D67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="1962.5" r="4.2" fill="#8B3E12" stroke="none" stroke-width="0"/>
+<a xlink:href="https://proceedings.mlr.press/v306/singer26a.html" aria-label="P01 Optimal Fair Aggregation of Crowdsourced Noisy Labels using Demographic Parity Constraints (2026)" target="_blank"><title>Optimal Fair Aggregation of Crowdsourced Noisy Labels using Demographic Parity Constraints (2026)</title>
+<text x="386" y="1970.5" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P01</text>
+<text x="460" y="1955.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Optimal Fair Aggregation of Crowdsourced Noisy</text>
+<text x="460" y="1986.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Labels using Demographic Parity Constraints</text>
+<text x="1718" y="1969.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ICML  2026</text>
+</a>
+<path d="M349 2045.5 H370" fill="none" stroke="#DA9D67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="2045.5" r="4.2" fill="#8B3E12" stroke="none" stroke-width="0"/>
+<path d="M383 2004 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.mlr.press/v306/benger26a.html" aria-label="P02 Fair Decisions from Calibrated Scores: Achieving Optimal Classification While Satisfying Sufficiency (2026)" target="_blank"><title>Fair Decisions from Calibrated Scores: Achieving Optimal Classification While Satisfying Sufficiency (2026)</title>
+<text x="386" y="2053.5" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P02</text>
+<text x="460" y="2038.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Fair Decisions from Calibrated Scores: Achieving Optimal</text>
+<text x="460" y="2069.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Classification While Satisfying Sufficiency</text>
+<text x="1718" y="2052.5" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ICML  2026</text>
+</a>
+<path d="M349 2113.0 H370" fill="none" stroke="#DA9D67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="2113.0" r="4.2" fill="#8B3E12" stroke="none" stroke-width="0"/>
+<path d="M383 2087 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.mlr.press/v202/xian23b.html" aria-label="P15 Fair and Optimal Classification via Post-Processing (2023)" target="_blank"><title>Fair and Optimal Classification via Post-Processing (2023)</title>
+<text x="386" y="2121.0" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P15</text>
+<text x="460" y="2121.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Fair and Optimal Classification via Post-Processing</text>
+<text x="1718" y="2120.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">ICML  2023</text>
+</a>
+<path d="M349 2165.0 H370" fill="none" stroke="#DA9D67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="2165.0" r="4.2" fill="#8B3E12" stroke="none" stroke-width="0"/>
+<path d="M383 2139 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://aclanthology.org/2025.findings-emnlp.821/" aria-label="P26 BiasFilter: An Inference-Time Debiasing Framework for Large Language Models (2025)" target="_blank"><title>BiasFilter: An Inference-Time Debiasing Framework for Large Language Models (2025)</title>
+<text x="386" y="2173.0" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P26</text>
+<text x="460" y="2173.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">BiasFilter: An Inference-Time Debiasing Framework for Large Language Models</text>
+<text x="1718" y="2172.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">EMNLP Findings  2025</text>
+</a>
+<path d="M349 2217.0 H370" fill="none" stroke="#DA9D67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="2217.0" r="4.2" fill="#8B3E12" stroke="none" stroke-width="0"/>
+<path d="M383 2191 H1718" fill="none" stroke="#D8E2E8" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/ab6022d3d669b5baafa24c91d7c407a6-Abstract-Conference.html" aria-label="P28 OxonFair: A Flexible Toolkit for Algorithmic Fairness (2024)" target="_blank"><title>OxonFair: A Flexible Toolkit for Algorithmic Fairness (2024)</title>
+<text x="386" y="2225.0" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P28</text>
+<text x="460" y="2225.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">OxonFair: A Flexible Toolkit for Algorithmic Fairness</text>
+<text x="1718" y="2224.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2024</text>
+</a>
+<text x="87" y="2290.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Decision rules</text>
+<path d="M349 2282.0 H370" fill="none" stroke="#DA9D67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349" cy="2282.0" r="4.2" fill="#8B3E12" stroke="none" stroke-width="0"/>
+<a xlink:href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/ce982f32f045d35df99d9b38f80be026-Abstract-Conference.html" aria-label="P23 Individual Fairness In Strategic Classification (2025)" target="_blank"><title>Individual Fairness In Strategic Classification (2025)</title>
+<text x="386" y="2290.0" fill="#8B3E12" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">P23</text>
+<text x="460" y="2290.0" fill="#102841" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0">Individual Fairness In Strategic Classification</text>
+<text x="1718" y="2289.0" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="18.5" font-weight="400" text-anchor="end" letter-spacing="0">NeurIPS  2025</text>
+</a>
+<path d="M68 2344 H1732" fill="none" stroke="#D8E2E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="2383" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">Fairness and bias in machine learning</text>
+<text x="1730" y="2383" fill="#425971" font-family="Inter, Arial, Liberation Sans, sans-serif" font-size="21" font-weight="400" text-anchor="end" letter-spacing="0">Team 21   •   survey/papers.csv</text>
+</svg>
